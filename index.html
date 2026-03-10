@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestro pasatiempo - Terror Elegante</title>
+   
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+    <style>
+        /* === PALETA DE COLORES EXACTA === */
+        :root {
+            --negro: #080808;       /* 75% Fondo principal */
+            --blanco: #dcdcdc;      /* 10% Texto base (blanco hueso/grisáceo para no cegar) */
+            --gris-oscuro: #171717; /* 7% Contenedores, filas alternas y bordes */
+            --rojo: #990000;        /* 5% Acentos de sangre, botón y líneas */
+            --violeta: #8a2be2;     /* 2% Detalles muy sutiles (brillo de tabla) */
+        }
+
+        body {
+            background-color: var(--negro);
+            color: var(--blanco);
+            font-family: 'Crimson Text', serif; /* Fuente de libro antiguo */
+            font-size: 18px;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* === ESTRUCTURA SEMÁNTICA: HEADER === */
+        header {
+            background-color: var(--negro);
+            padding: 60px 20px 40px;
+            text-align: center;
+            border-bottom: 2px solid var(--gris-oscuro);
+            position: relative;
+        }
+
+        /* Botón superior izquierdo */
+        .btn-saludo {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background-color: transparent;
+            color: var(--rojo);
+            border: 1px solid var(--rojo);
+            padding: 8px 18px;
+            text-decoration: none;
+            font-family: 'Cinzel Decorative', serif;
+            font-size: 1rem;
+            letter-spacing: 1px;
+            transition: all 0.4s ease;
+            cursor: pointer;
+        }
+
+        .btn-saludo:hover {
+            background-color: var(--rojo);
+            color: var(--blanco);
+            box-shadow: 0 0 15px var(--rojo);
+        }
+
+        h1 {
+            color: var(--blanco);
+            font-family: 'Cinzel Decorative', serif; /* Elegante y afilada */
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin: 0 0 10px 0;
+            letter-spacing: 3px;
+        }
+
+        h2 {
+            color: #888; /* Tono apagado para el subtítulo */
+            font-family: 'Crimson Text', serif;
+            font-size: 1.2rem;
+            font-weight: 400;
+            font-style: italic;
+            margin: 0;
+        }
+
+        /* === ESTRUCTURA SEMÁNTICA: MAIN === */
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        p {
+            text-align: justify;
+            margin-bottom: 30px;
+        }
+
+        /* NUEVA CLASE PARA CENTRAR LA IMAGEN */
+        .imagen-centrada {
+    display: block;
+    margin: 0 auto 40px auto;
+    width: 450px;
+    border-radius: 6px;
+    border: 1px solid white;
+    box-shadow: 0 0 15px white, 0 0 30px white;
+}
+
+        /* === TABLA DE PELÍCULAS === */
+        h3 {
+            font-family: 'Cinzel Decorative', serif;
+            color: var(--rojo);
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        /* Contenedor para los bordes redondeados */
+        .tabla-contenedor {
+            background-color: var(--gris-oscuro);
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid #222;
+            margin-bottom: 50px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+
+        th, td {
+            padding: 18px 20px;
+            border-bottom: 1px solid var(--negro);
+        }
+
+        th {
+            background-color: var(--negro);
+            color: var(--blanco);
+            font-family: 'Cinzel Decorative', serif;
+            letter-spacing: 1px;
+            font-size: 1.1rem;
+        }
+
+        tr:nth-child(even) {
+            background-color: rgba(0, 0, 0, 0.3); /* Alternancia sutil usando el gris oscuro de fondo */
+        }
+
+        tr:hover {
+            background-color: var(--negro);
+            transition: background-color 0.3s ease;
+        }
+
+        /* El 2% de Violeta se usa aquí para el brillo sobrenatural */
+        .brillo-rotten {
+            color: #fff;
+            font-weight: 600;
+            text-shadow: 0 0 8px var(--violeta), 0 0 15px var(--violeta);
+            text-align: center;
+        }
+
+        /* === VIDEO INCRUSTADO === */
+        .video-container {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+            margin-bottom: 40px;
+            padding: 20px;
+            background-color: var(--gris-oscuro);
+            border-radius: 8px;
+        }
+
+        iframe {
+            border: 1px solid var(--rojo);
+            border-radius: 4px;
+            box-shadow: 0 0 20px rgba(153, 0, 0, 0.2);
+            max-width: 100%;
+        }
+
+        /* === ESTRUCTURA SEMÁNTICA: FOOTER === */
+        footer {
+            background-color: var(--negro);
+            text-align: center;
+            padding: 30px 20px;
+            border-top: 1px solid var(--gris-oscuro);
+            font-size: 0.9rem;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="https://drive.google.com/file/d/1qkyIDf8Cb76uP4rLB4dLo9sE7rbnNk5D/view?usp=drive_link" class="btn-saludo" target="_blank">SALUDO</a>
+       
+        <h1>Nuestro pasatiempo</h1>
+        <h2>Ledezma Estrada Dora Hilda - Luevano Nava Daniela - Pareja: metro</h2>
+    </header>
+
+    <main>
+        <p>Hay una belleza innegable en lo macabro. Nuestro pasatiempo no consiste únicamente en buscar sobresaltos, sino en apreciar la tensión psicológica, la cinematografía de las sombras y las historias que exploran los rincones más profundos del miedo humano. Esta bitácora es un homenaje a las obras que han convertido nuestras noches en un insomnio voluntario.</p>
+
+        <img src="ivanal.jpeg" width="400" class="imagen-centrada" alt="Imagen de nuestro pasatiempo">
+
+        <h3>Clasificación de Rotten Tomatoes</h3>
+        <div class="tabla-contenedor">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Rango</th>
+                        <th>Obra Cinematográfica</th>
+                        <th>Año</th>
+                        <th style="text-align: center;">Calificación</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>I</td><td>Get Out (¡Huye!)</td><td>2017</td><td class="brillo-rotten">98%</td></tr>
+                    <tr><td>II</td><td>The Cabinet of Dr. Caligari</td><td>1920</td><td class="brillo-rotten">96%</td></tr>
+                    <tr><td>III</td><td>Psycho (Psicosis)</td><td>1960</td><td class="brillo-rotten">97%</td></tr>
+                    <tr><td>IV</td><td>Nosferatu</td><td>1922</td><td class="brillo-rotten">97%</td></tr>
+                    <tr><td>V</td><td>Alien</td><td>1979</td><td class="brillo-rotten">98%</td></tr>
+                    <tr><td>VI</td><td>The Babadook</td><td>2014</td><td class="brillo-rotten">98%</td></tr>
+                    <tr><td>VII</td><td>A Quiet Place (Un lugar en silencio)</td><td>2018</td><td class="brillo-rotten">96%</td></tr>
+                    <tr><td>VIII</td><td>Rosemary's Baby</td><td>1968</td><td class="brillo-rotten">96%</td></tr>
+                    <tr><td>IX</td><td>It Follows</td><td>2014</td><td class="brillo-rotten">95%</td></tr>
+                    <tr><td>X</td><td>Hereditary</td><td>2018</td><td class="brillo-rotten">90%</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h3>Archivo Audiovisual</h3>
+
+<div class="video-container">
+    <iframe width="700" height="394"
+    src="https://www.youtube.com/embed/Wz719b9QUqY"
+    title="Tráiler de Psicosis"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen>
+    </iframe>
+</div>
+    </main>
+
+    <footer>
+        <p>Act. 3 – Tablas y multimedia / Segunda página WEB (mipasatiempo).</p>
+    </footer>
+
+</body>
+</html>
